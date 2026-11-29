@@ -1413,11 +1413,14 @@ footer#contact {
 }
 .store-highlights-video {
   display: block;
-  width: 100%;
-  aspect-ratio: 1778 / 534;
+  width: min(100%, 360px);
+  max-height: 72svh;
+  margin: 0 auto;
+  aspect-ratio: 9 / 16;
   border: 1px solid rgba(250, 204, 21, 0.22);
   border-radius: 16px;
   background: #070a12;
+  object-fit: cover;
 }
 .store-highlights-video:fullscreen,
 .store-highlights-video:-webkit-full-screen {
